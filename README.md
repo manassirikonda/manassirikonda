@@ -1,7 +1,7 @@
 
 # Manas Sirikonda
 
-**AI Solutions Architecture | Software Engineering | Data Science & Engineering | Enterprise Platforms**
+**AI Solutions Architecture | Data Science & Engineering | Software Engineering | Enterprise Platforms**
 
 ## About Me
 
