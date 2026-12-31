@@ -18,22 +18,17 @@ My professional interests span artificial intelligence, scalable application arc
 - Cloud Computing and DevOps
 - Technical Product Management and Solution Delivery
 
+
 ## Featured Project
 
-### StagePass - Event Ticketing Platform
+### [StagePass - Full-Stack Event Ticketing Platform](https://github.com/manassirikonda/stagepass)
 
-An independent full-stack portfolio project exploring event discovery, transactional seat reservations, real-time inventory synchronization and simulated checkout.
+An independent portfolio project demonstrating full-stack engineering, real-time inventory management, transactional seat reservations, REST APIs and automated testing.
 
-**Technology Stack:** React, Next.js, TypeScript, C#, ASP.NET Core, .NET 10, PostgreSQL, Redis, SignalR and Docker.
+**Technology Stack:** React, Next.js, TypeScript, C#, ASP.NET Core, PostgreSQL, Redis, SignalR, Docker, GitHub Actions and Playwright.
 
-**Technical Highlights:**
+**[View Source Code, Architecture, Documentation & Screenshots](https://github.com/manassirikonda/stagepass)**
 
-- REST API development and database integration
-- Transactional inventory and concurrency control
-- Real-time updates using SignalR and WebSockets
-- Idempotent checkout operations
-- Automated API, unit and end-to-end testing
-- Continuous integration using GitHub Actions
 
 ## Engineering Interests
 
